@@ -1,20 +1,51 @@
-# luians_blood
+# LuiansBlood – SAD Project (Flutter + Supabase)
 
-A new Flutter project.
+Blood bank user list application built with **Flutter** and **Supabase** for the **Systems Analysis & Design (SAD)** course.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Student Information
+- **Name:** Amlan Kumar Das
+- **Student ID:** 0182320012101286
+- **Batch:** 62
+- **Section:** E
+- **Department:** CSE
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Project Summary
+This application supports:
+- **Authentication** using Supabase (Login/Sign up)
+- **CRUD operations** for blood bank user/donor data:
+  - Name
+  - Email
+  - Blood Group
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
 
-//flutter clean
+## Technology Used
+- Flutter
+- Supabase (Auth + Database)
+
+---
+
+## Main Features
+- Sign up / Login / Logout
+- Add user/donor
+- View user/donor list
+- Update user/donor data
+- Delete user/donor data
+
+---
+
+## How to Run (Local)
+### Prerequisites
+- Flutter SDK installed
+- A Supabase project with Auth + Database enabled
+
+### Run steps
+```bash
+git clone https://github.com/amlanCodeEngineer/luians_blood.git
+cd luians_blood
 flutter pub get
 flutter run
